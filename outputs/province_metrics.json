@@ -604,5 +604,193 @@
       "% NIRE over Peninsula PDBF (Province)": 0.04,
       "Curtailment Ratio (Province)": 7.33
     }
+  },
+  "2026-07": {
+    "Badajoz": {
+      "% NIRE over Peninsula PDBF (Province)": 2.4,
+      "Curtailment Ratio (Province)": 27.92
+    },
+    "Sevilla": {
+      "% NIRE over Peninsula PDBF (Province)": 1.05,
+      "Curtailment Ratio (Province)": 21.8
+    },
+    "Zaragoza": {
+      "% NIRE over Peninsula PDBF (Province)": 0.41000000000000003,
+      "Curtailment Ratio (Province)": 12.92
+    },
+    "Almeria": {
+      "% NIRE over Peninsula PDBF (Province)": 0.33,
+      "Curtailment Ratio (Province)": 58.11
+    },
+    "Granada": {
+      "% NIRE over Peninsula PDBF (Province)": 0.25,
+      "Curtailment Ratio (Province)": 39.81
+    },
+    "Lleida": {
+      "% NIRE over Peninsula PDBF (Province)": 0.21000000000000002,
+      "Curtailment Ratio (Province)": 53.55
+    },
+    "Toledo": {
+      "% NIRE over Peninsula PDBF (Province)": 0.17,
+      "Curtailment Ratio (Province)": 20.79
+    },
+    "Malaga": {
+      "% NIRE over Peninsula PDBF (Province)": 0.16,
+      "Curtailment Ratio (Province)": 31.8
+    },
+    "Teruel": {
+      "% NIRE over Peninsula PDBF (Province)": 0.14,
+      "Curtailment Ratio (Province)": 10.57
+    },
+    "Cadiz": {
+      "% NIRE over Peninsula PDBF (Province)": 0.11,
+      "Curtailment Ratio (Province)": 6.96
+    },
+    "Ciudad Real": {
+      "% NIRE over Peninsula PDBF (Province)": 0.1,
+      "Curtailment Ratio (Province)": 17.83
+    },
+    "Burgos": {
+      "% NIRE over Peninsula PDBF (Province)": 0.08,
+      "Curtailment Ratio (Province)": 32.76
+    }
+  },
+  "2026-08": {
+    "Badajoz": {
+      "% NIRE over Peninsula PDBF (Province)": 1.74,
+      "Curtailment Ratio (Province)": 20.46
+    },
+    "Sevilla": {
+      "% NIRE over Peninsula PDBF (Province)": 0.91,
+      "Curtailment Ratio (Province)": 17.34
+    },
+    "Cadiz": {
+      "% NIRE over Peninsula PDBF (Province)": 0.24,
+      "Curtailment Ratio (Province)": 9.73
+    },
+    "Granada": {
+      "% NIRE over Peninsula PDBF (Province)": 0.22,
+      "Curtailment Ratio (Province)": 32.53
+    },
+    "Lleida": {
+      "% NIRE over Peninsula PDBF (Province)": 0.16,
+      "Curtailment Ratio (Province)": 49.45
+    },
+    "Caceres": {
+      "% NIRE over Peninsula PDBF (Province)": 0.16,
+      "Curtailment Ratio (Province)": 14.91
+    },
+    "Malaga": {
+      "% NIRE over Peninsula PDBF (Province)": 0.09,
+      "Curtailment Ratio (Province)": 17.66
+    },
+    "Toledo": {
+      "% NIRE over Peninsula PDBF (Province)": 0.07,
+      "Curtailment Ratio (Province)": 8.48
+    },
+    "Huelva": {
+      "% NIRE over Peninsula PDBF (Province)": 0.07,
+      "Curtailment Ratio (Province)": 8.75
+    },
+    "Burgos": {
+      "% NIRE over Peninsula PDBF (Province)": 0.06,
+      "Curtailment Ratio (Province)": 24.97
+    },
+    "Cuenca": {
+      "% NIRE over Peninsula PDBF (Province)": 0.06,
+      "Curtailment Ratio (Province)": 3.34
+    },
+    "Zaragoza": {
+      "% NIRE over Peninsula PDBF (Province)": 0.05,
+      "Curtailment Ratio (Province)": 8.97
+    }
+  },
+  "2026-09": {
+    "Badajoz": {
+      "% NIRE over Peninsula PDBF (Province)": 1.72,
+      "Curtailment Ratio (Province)": 26.0
+    },
+    "Sevilla": {
+      "% NIRE over Peninsula PDBF (Province)": 1.28,
+      "Curtailment Ratio (Province)": 21.86
+    },
+    "Cadiz": {
+      "% NIRE over Peninsula PDBF (Province)": 0.58,
+      "Curtailment Ratio (Province)": 14.24
+    },
+    "Caceres": {
+      "% NIRE over Peninsula PDBF (Province)": 0.37,
+      "Curtailment Ratio (Province)": 27.92
+    },
+    "Granada": {
+      "% NIRE over Peninsula PDBF (Province)": 0.17,
+      "Curtailment Ratio (Province)": 24.67
+    },
+    "Toledo": {
+      "% NIRE over Peninsula PDBF (Province)": 0.17,
+      "Curtailment Ratio (Province)": 21.93
+    },
+    "Huelva": {
+      "% NIRE over Peninsula PDBF (Province)": 0.12,
+      "Curtailment Ratio (Province)": 14.87
+    },
+    "Ciudad Real": {
+      "% NIRE over Peninsula PDBF (Province)": 0.11,
+      "Curtailment Ratio (Province)": 21.45
+    },
+    "Malaga": {
+      "% NIRE over Peninsula PDBF (Province)": 0.09,
+      "Curtailment Ratio (Province)": 12.59
+    },
+    "Zaragoza": {
+      "% NIRE over Peninsula PDBF (Province)": 0.09,
+      "Curtailment Ratio (Province)": 9.07
+    },
+    "Teruel": {
+      "% NIRE over Peninsula PDBF (Province)": 0.08,
+      "Curtailment Ratio (Province)": 7.55
+    }
+  },
+  "2026-10": {
+    "Sevilla": {
+      "% NIRE over Peninsula PDBF (Province)": 0.66,
+      "Curtailment Ratio (Province)": 14.66
+    },
+    "Ciudad Real": {
+      "% NIRE over Peninsula PDBF (Province)": 0.62,
+      "Curtailment Ratio (Province)": 25.98
+    },
+    "Badajoz": {
+      "% NIRE over Peninsula PDBF (Province)": 0.43000000000000005,
+      "Curtailment Ratio (Province)": 11.56
+    },
+    "Toledo": {
+      "% NIRE over Peninsula PDBF (Province)": 0.36,
+      "Curtailment Ratio (Province)": 34.64
+    },
+    "Cadiz": {
+      "% NIRE over Peninsula PDBF (Province)": 0.26,
+      "Curtailment Ratio (Province)": 11.21
+    },
+    "Caceres": {
+      "% NIRE over Peninsula PDBF (Province)": 0.25,
+      "Curtailment Ratio (Province)": 14.04
+    },
+    "Granada": {
+      "% NIRE over Peninsula PDBF (Province)": 0.09,
+      "Curtailment Ratio (Province)": 14.87
+    },
+    "Huelva": {
+      "% NIRE over Peninsula PDBF (Province)": 0.08,
+      "Curtailment Ratio (Province)": 10.19
+    },
+    "Malaga": {
+      "% NIRE over Peninsula PDBF (Province)": 0.07,
+      "Curtailment Ratio (Province)": 11.08
+    },
+    "Soria": {
+      "% NIRE over Peninsula PDBF (Province)": 0.06,
+      "Curtailment Ratio (Province)": 8.31
+    }
   }
 }
